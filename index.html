@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>313Sports – AI-Powered Sports Content</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- ───────────── NAVIGATION ───────────── -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo">
+        <svg viewBox="0 0 160 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="313Sports">
+          <text x="0" y="26" font-family="Inter" font-weight="800" font-size="26" fill="#ffffff">313</text>
+          <text x="50" y="26" font-family="Inter" font-weight="400" font-size="18" fill="#f0c228">Sports</text>
+        </svg>
+      </a>
+      <ul class="nav__links">
+        <li><a href="#arena">Arena</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#careers">Careers</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--yellow nav__cta">Request Demo</a>
+      <button class="nav__burger" id="navBurger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#arena">Arena</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><a href="#careers">Careers</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+      <li><a href="#contact" class="btn btn--yellow">Request Demo</a></li>
+    </ul>
+  </div>
+
+  <!-- ───────────── HERO ───────────── -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero__content">
+      <p class="hero__eyebrow">AI-Powered Sports Content Platform</p>
+      <h1 class="hero__title">
+        We Power<br />
+        <span class="hero__title--accent">Sports Content!</span>
+      </h1>
+      <p class="hero__subtitle">
+        650+ teams, leagues, and broadcasters trust 313Sports to automatically<br class="br-desktop" />
+        create and distribute personalized highlight packages at scale.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--yellow btn--lg">Request a Demo</a>
+        <a href="#arena" class="btn btn--ghost btn--lg">Explore Arena</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ───────────── STATS BAR ───────────── -->
+  <section class="stats-bar">
+    <div class="stats-bar__inner">
+      <div class="stat">
+        <span class="stat__number" data-target="650">0</span>
+        <span class="stat__plus">+</span>
+        <span class="stat__label">Clients Worldwide</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number" data-target="1000">0</span>
+        <span class="stat__plus">+</span>
+        <span class="stat__label">Highlight Packages / Minute</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number" data-target="70">0</span>
+        <span class="stat__plus">%</span>
+        <span class="stat__label">Avg. Session Increase</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number" data-target="30">0</span>
+        <span class="stat__plus">%</span>
+        <span class="stat__label">YoY Growth</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── CLIENTS LOGO STRIP ───────────── -->
+  <section class="clients" id="clients">
+    <div class="clients__header">
+      <p class="section-label">Trusted By The World's Best</p>
+    </div>
+    <div class="clients__track-wrapper">
+      <div class="clients__track" id="clientsTrack">
+        <!-- duplicated for seamless loop -->
+        <div class="clients__logos">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/LaLiga_logo_2023.svg/200px-LaLiga_logo_2023.svg.png" alt="LaLiga" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/National_Basketball_Association_logo.svg/130px-National_Basketball_Association_logo.svg.png" alt="NBA" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3a/05_NHL_Shield.svg/150px-05_NHL_Shield.svg.png" alt="NHL" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d9/DAZN_Logo.svg/200px-DAZN_Logo.svg.png" alt="DAZN" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Youtube_logo.png/200px-Youtube_logo.png" alt="YouTube" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/FIBA_logo.svg/160px-FIBA_logo.svg.png" alt="FIBA" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/200px-Amazon_logo.svg.png" alt="Amazon" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/NBC_Sports_2012.svg/200px-NBC_Sports_2012.svg.png" alt="NBC Sports" />
+        </div>
+        <!-- Clone for seamless scroll -->
+        <div class="clients__logos" aria-hidden="true">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/LaLiga_logo_2023.svg/200px-LaLiga_logo_2023.svg.png" alt="LaLiga" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/0/03/National_Basketball_Association_logo.svg/130px-National_Basketball_Association_logo.svg.png" alt="NBA" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/3/3a/05_NHL_Shield.svg/150px-05_NHL_Shield.svg.png" alt="NHL" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d9/DAZN_Logo.svg/200px-DAZN_Logo.svg.png" alt="DAZN" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Youtube_logo.png/200px-Youtube_logo.png" alt="YouTube" />
+          <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/FIBA_logo.svg/160px-FIBA_logo.svg.png" alt="FIBA" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Amazon_logo.svg/200px-Amazon_logo.svg.png" alt="Amazon" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/NBC_Sports_2012.svg/200px-NBC_Sports_2012.svg.png" alt="NBC Sports" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── ARENA FEATURE ───────────── -->
+  <section class="feature feature--left" id="arena">
+    <div class="feature__inner">
+      <div class="feature__media">
+        <div class="feature__video-frame">
+          <div class="feature__video-placeholder">
+            <div class="play-btn" id="arenaPlay" data-track="arena_video_play">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <div class="feature__video-bg feature__video-bg--arena"></div>
+          </div>
+        </div>
+      </div>
+      <div class="feature__copy">
+        <p class="section-label">Arena</p>
+        <h2 class="feature__title">Your AI-Powered<br />Content Engine</h2>
+        <p class="feature__body">
+          Arena automates the entire content creation workflow — from live game footage to fully produced, branded highlights — delivered across every platform in minutes, not hours.
+        </p>
+        <ul class="feature__list">
+          <li>Automated highlight detection</li>
+          <li>AI-driven storytelling</li>
+          <li>Multi-platform distribution</li>
+          <li>Real-time personalization</li>
+        </ul>
+        <a href="#contact" class="btn btn--yellow" data-track="arena_cta_click">Learn More About Arena</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── VALUE PROPS ───────────── -->
+  <section class="values" id="values">
+    <div class="values__inner">
+      <div class="values__header">
+        <p class="section-label">Why 313Sports</p>
+        <h2 class="values__title">Give Your Fans More of the<br />Content They Crave</h2>
+      </div>
+      <div class="values__grid">
+        <div class="value-card" data-track="value_card_view">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" stroke="#f0c228" stroke-width="2"/>
+              <path d="M16 32L24 16l8 16" stroke="#f0c228" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M18.5 27h11" stroke="#f0c228" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Scale Without Limits</h3>
+          <p>Generate 1,000+ highlight packages per minute automatically — no editorial bottleneck, no delays.</p>
+        </div>
+        <div class="value-card" data-track="value_card_view">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" stroke="#f0c228" stroke-width="2"/>
+              <circle cx="24" cy="24" r="8" stroke="#f0c228" stroke-width="2"/>
+              <path d="M24 8v4M24 36v4M8 24h4M36 24h4" stroke="#f0c228" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Personalize at Scale</h3>
+          <p>Deliver hyper-relevant content to every fan — by team, player, or moment — automatically.</p>
+        </div>
+        <div class="value-card" data-track="value_card_view">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" stroke="#f0c228" stroke-width="2"/>
+              <path d="M14 30l6-8 5 6 4-5 5 7" stroke="#f0c228" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3>Prove Your Impact</h3>
+          <p>Real-time analytics track engagement, session time, and revenue lift across every piece of content.</p>
+        </div>
+        <div class="value-card" data-track="value_card_view">
+          <div class="value-card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="22" stroke="#f0c228" stroke-width="2"/>
+              <path d="M18 18h12v12H18z" stroke="#f0c228" stroke-width="2"/>
+              <path d="M14 14l4 4M34 14l-4 4M14 34l4-4M34 34l-4-4" stroke="#f0c228" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3>Always Innovating</h3>
+          <p>Our AI models train on millions of sports moments, continuously improving detection and storytelling.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── TESTIMONIALS ───────────── -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials__inner">
+      <p class="section-label">What Our Clients Say</p>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <blockquote>
+            "313Sports has transformed how we deliver content to our fans. We went from hours to minutes — the results speak for themselves."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">NBA</div>
+            <div>
+              <strong>Digital Media Team</strong>
+              <span>NBA</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <blockquote>
+            "The AI quality is remarkable. It finds the moments that matter most and packages them beautifully for every platform."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">NHL</div>
+            <div>
+              <strong>Content Operations</strong>
+              <span>NHL</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <blockquote>
+            "Our 30% year-over-year growth in content engagement is directly attributable to the personalization 313Sports enables."
+          </blockquote>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">LL</div>
+            <div>
+              <strong>Head of Digital</strong>
+              <span>LaLiga</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── CTA ───────────── -->
+  <section class="cta-section" id="contact">
+    <canvas id="ctaCanvas"></canvas>
+    <div class="cta-section__inner">
+      <p class="section-label">Get Started</p>
+      <h2 class="cta-section__title">Ready to Transform<br />Your Sports Content?</h2>
+      <p class="cta-section__subtitle">Join 650+ teams, leagues, and broadcasters already using 313Sports.</p>
+      <form class="cta-form" id="ctaForm" novalidate>
+        <div class="cta-form__row">
+          <input type="text" name="firstName" placeholder="First Name" required autocomplete="given-name" />
+          <input type="text" name="lastName" placeholder="Last Name" required autocomplete="family-name" />
+        </div>
+        <div class="cta-form__row">
+          <input type="email" name="email" placeholder="Work Email" required autocomplete="email" />
+          <input type="text" name="company" placeholder="Company / League / Team" required />
+        </div>
+        <button type="submit" class="btn btn--yellow btn--lg btn--full" id="submitBtn" data-track="demo_form_submit">
+          Request a Demo
+        </button>
+        <p class="cta-form__note">No spam. We'll be in touch within one business day.</p>
+      </form>
+      <div class="cta-success" id="ctaSuccess" hidden>
+        <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="30" stroke="#f0c228" stroke-width="2"/><path d="M20 32l8 8 16-16" stroke="#f0c228" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>You're all set!</h3>
+        <p>Our team will reach out within one business day.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── FOOTER ───────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <a href="#" class="footer__logo">
+          <svg viewBox="0 0 140 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <text x="0" y="28" font-family="Inter" font-weight="800" font-size="28" fill="#ffffff">313</text>
+            <text x="55" y="28" font-family="Inter" font-weight="400" font-size="20" fill="#f0c228">Sports</text>
+          </svg>
+        </a>
+        <div class="footer__social">
+          <a href="#" aria-label="LinkedIn" data-track="footer_social_linkedin">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" data-track="footer_social_instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" data-track="footer_social_youtube">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 001.46 6.42 29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.95 1.97C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 001.95-1.97A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#0a0a0a"/></svg>
+          </a>
+          <a href="#" aria-label="X (Twitter)" data-track="footer_social_x">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" data-track="footer_social_facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">©2026 313Sports Technologies Ltd. All rights reserved.</p>
+        <nav class="footer__legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Accessibility</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
